@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "zipir",
+  "version": "${version}",
+  "name": "Zipir",
+  "description": "Chatte biri 'zıpır' yazarsa /tpahereyes Gaks_v311 komutunu calistirir.",
+  "authors": ["Gaks_v311"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.zipir.Zipir"]
+  },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
